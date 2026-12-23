@@ -1,0 +1,1 @@
+{"name":"project2027","private":true,"type":"module","scripts":{"build":"node build.cjs","dev":"node build.cjs && node preview.mjs","test":"node tests/check.cjs && node tests/offline.cjs && node tests/worker.mjs"}}

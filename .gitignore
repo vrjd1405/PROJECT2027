@@ -1,0 +1,6 @@
+dist/
+.openai/
+.env*
+.vercel/
+node_modules/
+*backup*.json
